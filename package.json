@@ -1,0 +1,49 @@
+{
+  "name": "@guizeira/apps-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the GFONSECA Apps suite (paste, hook, security) — talks HTTP to apps-api.gfonseca.site.",
+  "type": "module",
+  "bin": {
+    "apps-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "test": "node --test --experimental-test-coverage dist/*.test.js"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "paste",
+    "webhook",
+    "security-scanner",
+    "gfonseca"
+  ],
+  "author": "Guilherme Fonseca",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guizeira/apps-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/guizeira/apps-mcp/issues"
+  },
+  "homepage": "https://apps-api.gfonseca.site/",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
